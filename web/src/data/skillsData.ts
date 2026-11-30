@@ -31,6 +31,7 @@ export const skillsData: SkillsData = {
         {href: "https://www.npmjs.com/package/documentation", iconId: "npm"},
         {href: "https://gulpjs.com/", iconId: "gulp"},
         {href: "https://nodejs.org/docs/latest/api/", imgSrc: nodeJs},
+        {href: "https://www.mongodb.com/docs/", iconId: "mongodb"},
         {href: "https://styled-components.com/", imgSrc: stComm}
     ],
 
@@ -49,5 +50,7 @@ export const skillsData: SkillsData = {
         { href: "mailto:youshtuchka@gmail.com", iconId: "gmail" },
         { href: "https://t.me/Youpushka", iconId: "telegram" },
         { href: "https://wa.me/79060287084", iconId: "whatsapp" },
+        { href: "https://www.linkedin.com/in/sergey-budyakin/", iconId: "linkedIn" },
+        { href: "https://x.com/Sergej550354", iconId: "x" },
     ]
 }

@@ -1,12 +1,30 @@
 [
   {
     "previewType": "live",
+    "technologies": "Angular 19 TS NgRx NestJS PostgreSQL",
+    "title": "MFUA Task Manager",
+    "slideText": "Diploma project: an internal team task manager",
+    "descText": "Дипломный проект МФЮА — таск-менеджер для внутренних командных сценариев компании. Разрабатывался совместно с backend-разработчиком; моя зона ответственности — frontend на Angular и NgRx: доски, колонки и карточки задач, комментарии, участники и учёт времени. Backend построен на NestJS, данные хранятся в PostgreSQL",
+    "buttonText": "Open <~>",
+    "link": "https://obigreen.github.io/diploma_mfua/"
+  },
+  {
+    "previewType": "live",
     "technologies": "HTML5 CSS3 JS PHP Swiper TelegramBot API",
     "title": "VitaCall",
     "slideText": "Adaptive recruiting landing page for a call-center team",
     "descText": "VitaCall — коммерческий адаптивный лендинг для набора операторов в международный call-центр. Проект создавался без готового макета и без референсов: на входе были только текстовые блоки и задача собрать рабочую структуру страницы. Я реализовал верстку, адаптив под desktop/mobile, sticky header с burger-menu, CTA pop-up, плавную навигацию по секциям, Swiper-слайдер отзывов, анимацию карьерного блока, многошаговую анкету с прогрессом, валидацией и сбором ответов, а также отправку заявок в Telegram-бот через PHP endpoint. На текущей рабочей версии сайта дополнительно присутствует переключение языка RU/UZ; эту языковую доработку реализовывал не я. Также на текущей версии сайта отсутствует favicon. [commercial], Сссылка на гит деплой для корректного отображению live превью. real link - [https://vitacall.ru/]",
     "buttonText": "Open <~>",
     "link": "https://obigreen.github.io/portfolio-hub/projects/landings/vitaCall/"
+  },
+  {
+    "previewType": "live",
+    "technologies": "HTML5 CSS3 JS Swiper Keitaro",
+    "title": "Promo Quiz Converter",
+    "slideText": "Multi-step promotional landing page for Keitaro",
+    "descText": "Quiz ворока с проектной работы, дорабатывал, реализовывал новую логику, этот вариант не оригинал базового quiz лендинга компании, базовый выкладывать не могу, этот выкаченный, но полностью очищенный и доработанный под гибкую работу с разными продуктами, ГЕО, стилями на одном леднинге, убранны хардкод решения, подтянуты параметры(название параметров не оригинальное) под Keitaro, базовый лендинг компании имеет такой же flow но это gulp проект с заменяемыми пересобераемыми компонентами блоков. Для портфолио я сохранил эту архитектуру, заменил продукт, визуал и текст на демонстрационную тематику, добавив еще одну папку проекта можно за минуты преобразить лендинг под другое наполнение и другой товар, и язык",
+    "buttonText": "Open <~>",
+    "link": "https://obigreen.github.io/promo-quiz-converter/"
   },
   {
     "previewType": "live",
@@ -24,7 +42,7 @@
     "slideText": "Interactive Practice Platform for Games",
     "descText": "Данный проект представляет собой платформу для практики JavaScript, которая включает различные интерактивные игры. Он реализован с использованием HTML, CSS и JavaScript, а также применяет современные веб-технологии и API. Платформа уже содержит несколько игр с возможностью добавления новых. Проект имеет адаптивный интерфейс, обеспечивающий совместимость с разными устройствами, и структурирован таким образом, чтобы легко расширяться в будущем. Планируется дальнейшее добавление новых игр и решений, доработка существующих (новые игровые механики, исправление багов), улучшение дизайна и перенос платформы с базовой структуры на фреймворк/библиотеку React. [pet]",
     "buttonText": "Open <~>",
-    "link": "https://obigreen.github.io/practiceJs/"
+    "link": "https://obigreen.github.io/mini-js-games/"
   },
   {
     "previewType": "live",
@@ -46,10 +64,10 @@
   },
   {
     "previewType": "live",
-    "technologies": "HTML5 CSS3 JS Swiper WordPress PHP ACF TelegramBot API",
+    "technologies": "HTML5 CSS3 JS Swiper WordPress PHP ACF WP-CLI MySQL",
     "title": "Shadient.co",
-    "slideText": "working...",
-    "descText": "Адаптивный figma lending, в процессе натяжки на wordpress",
+    "slideText": "Multipage WordPress theme with fully editable content",
+    "descText": "Shadient.co — многостраничный сайт digital-агентства по готовому Figma-макету. Статическая версия была переработана в собственную тему WordPress без Elementor. Через админку редактируются тексты, изображения, меню и общие подписи, а услуги, проекты, отзывы и партнёры вынесены в отдельные типы записей. Новая услуга или кейс добавляется из админки и получает собственную страницу без изменений в шаблонах. Для полей используется ACF. Отдельный плагин Shadient Core регистрирует структуру контента, глобальные настройки, сохраняет заявки как приватные записи и содержит повторяемый импорт демо-данных через WP-CLI. На фронтенде реализованы адаптивная верстка, две бесконечные ленты логотипов, Swiper-слайдер отзывов, архивы проектов и услуг, страницы кейсов и 404. Публичная ссылка открывает статическую демоверсию; рабочая WordPress-сборка развёрнута локально в LocalWP. [pet]",
     "buttonText": "Open <~>",
     "link": "https://obigreen.github.io/portfolio-hub/projects/multipage/shadient/"
   },
